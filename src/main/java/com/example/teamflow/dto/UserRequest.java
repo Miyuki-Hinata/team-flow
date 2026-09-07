@@ -42,6 +42,4 @@ public class UserRequest {
     // 権限レベル。1 = 一般/ 2 = 管理者（User.isAdmin() が level == 2 で判定する）。
     @NotNull(message = "権限レベルを入力してください")
     private Long level;
-
-    private Long updatedBy;
 }

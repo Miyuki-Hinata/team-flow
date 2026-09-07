@@ -72,7 +72,6 @@ public class UserService {
 
         user.setRole(request.getRole());
         user.setLevel(request.getLevel());
-        user.setUpdatedBy(request.getUpdatedBy());
 
         if (request.getDepartmentId() != null) {
             Department department = departmentRepository.findById(request.getDepartmentId())
@@ -103,7 +102,6 @@ public class UserService {
 
         existingUser.setRole(request.getRole());
         existingUser.setLevel(request.getLevel());
-        existingUser.setUpdatedBy(request.getUpdatedBy());
 
         if (request.getDepartmentId() != null) {
             Department department = departmentRepository.findById(request.getDepartmentId())

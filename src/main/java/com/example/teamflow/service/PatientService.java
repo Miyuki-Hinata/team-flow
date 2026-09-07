@@ -46,7 +46,6 @@ public class PatientService {
         patient.setTel(request.getTel());
         patient.setEmergencyContactName(request.getEmergencyContactName());
         patient.setEmergencyContactTel(request.getEmergencyContactTel());
-        patient.setUpdatedBy(request.getUpdatedBy());
 
         if (request.getDoctorId() != null) {
             User doctor = userRepository.findById(request.getDoctorId())
@@ -77,7 +76,6 @@ public class PatientService {
         existingPatient.setTel(request.getTel());
         existingPatient.setEmergencyContactName(request.getEmergencyContactName());
         existingPatient.setEmergencyContactTel(request.getEmergencyContactTel());
-        existingPatient.setUpdatedBy(request.getUpdatedBy());
 
         if (request.getDoctorId() != null) {
             User doctor = userRepository.findById(request.getDoctorId())

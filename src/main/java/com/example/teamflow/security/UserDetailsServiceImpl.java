@@ -39,7 +39,8 @@ public class UserDetailsServiceImpl implements UserDetailsService {
             authorities.add(new SimpleGrantedAuthority("ROLE_USER"));
         }
 
-        return new org.springframework.security.core.userdetails.User(
+        return new LoginUser(
+                user.getId(),
                 user.getLoginId(),
                 user.getPassword(),
                 authorities

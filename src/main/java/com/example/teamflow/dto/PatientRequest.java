@@ -42,5 +42,4 @@ public class PatientRequest {
 
     private Long doctorId;
     private Long departmentId;
-    private Long updatedBy;
 }
