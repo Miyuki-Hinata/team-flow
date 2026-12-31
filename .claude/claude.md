@@ -1,7 +1,7 @@
 # TeamFlow プロジェクト概要
 
 ## 技術スタック
-- Java 17 / Spring Boot 4.0.3
+- Java 21 / Spring Boot 4.0.3
 - MySQL（Docker）
 - JWT認証
 
